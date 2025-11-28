@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        
+        body {
+            width: 100%;
+            height: 900px;
+            background: linear-gradient(45deg, rgb(37, 92, 69), rgb(6, 63, 51));
+            padding-top: 50px;
+        }
+        
+        .main-container {
+            width: 60%;
+            height: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 250px);
+            gap: 25px;
+            justify-content: center;
+            margin: auto;
+        }
+        
+        .product {
+            width: 250px;
+            height: 360px;
+            background-color: rgba(255, 255, 255, 0.567);
+            border-radius: 10px;
+            padding: 20px;
+            border: 1px solid white;
+        }
+        
+        #hide {
+            display: none;
+        }
+        
+        #hide2 {
+            display: none;
+        }
+        
+        #hide3 {
+            display: none;
+        }
+        
+        .pro-image-box {
+            width: 210px;
+            height: 210px;
+            background-color: white;
+            box-shadow: 0px 0px 2px 1px black;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        
+        .pro-image-box img {
+            width: 100%;
+        }
+        
+        .pip {
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+        
+        .pip2 {
+            font-size: 18px;
+            color: green;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        .pip2 span {
+            text-decoration: line-through;
+            color: rgb(52, 52, 52);
+            font-size: 15px;
+            font-weight: 400;
+        }
+        
+        .btn1 {
+            width: 100%;
+            height: 30px;
+            border-radius: 5px;
+            background-color: rgb(255, 170, 0);
+            border: none;
+            margin-top: 10px;
+            font-size: 16px;
+            box-shadow: 0px 0px 2px 1px black;
+            cursor: pointer;
+        }
+        
+        .btn-box {
+            width: 200px;
+            margin: auto;
+            height: 40px;
+            margin-top: 50px;
+        }
+        
+        .btn2 {
+            width: 200px;
+            height: 40px;
+            font-size: 18px;
+            background-color: rgb(5, 208, 5);
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0px 0px 2px 1px rgb(0, 0, 0);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="product">
+            <div class="pro-image-box"><img src="Image/Oil1.jpg" alt=""></div>
+            <p class="pip">5 Ltr. Black Mustard Oil</p>
+            <p class="pip2">₹1,332.50 <span>₹2,050.00</span></p>
+            <button class="btn1">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="pro-image-box"><img src="Image/Oil2.jpg" alt=""></div>
+            <p class="pip">5 Ltr. Black Mustard Oil</p>
+            <p class="pip2">₹1,350.95 <span>₹2,050.00</span></p>
+            <button class="btn1">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <div class="pro-image-box"><img src="Image/Oil3.png" alt=""></div>
+            <p class="pip">2 Ltr. Black Mustard Oil</p>
+            <p class="pip2">₹860.00 <span>₹688.00</span></p>
+            <button class="btn1">Add to Cart</button>
+        </div>
+
+        <div class="product" id="hide">
+            <div class="pro-image-box"><img src="Image/Oil4.jpg" alt=""></div>
+            <p class="pip">1 Ltr. Black Mustard Oil</p>
+            <p class="pip2">₹456.00 <span>₹480.00</span></p>
+            <button class="btn1">Add to Cart</button>
+        </div>
+
+        <div class="product" id="hide2">
+            <div class="pro-image-box"><img src="Image/Oil5.jpg" alt=""></div>
+            <p class="pip">5 Ltr. Yellow Mustard Oil</p>
+            <p class="pip2">₹2,071.00 <span>₹2,180.00</span></p>
+            <button class="btn1">Add to Cart</button>
+        </div>
+
+        <div class="product" id="hide3">
+            <div class="pro-image-box"><img src="Image/Oil6.png" alt=""></div>
+            <p class="pip">1 Ltr. Yellow Mustard Oil</p>
+            <p class="pip2">₹535.80 <span>₹564.00</span></p>
+            <button class="btn1">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="btn-box"><button onclick="show()" class="btn2">Show more</button></div>
+
+
+    <script>
+        function show() {
+            document.getElementById("hide").style.display = "block"
+            document.getElementById("hide2").style.display = "block"
+            document.getElementById("hide3").style.display = "block"
+        }
+    </script>
+</body>
+
+</html>
